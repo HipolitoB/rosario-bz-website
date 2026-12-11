@@ -1,11 +1,19 @@
-# `rosario-bz-website` — Rosario BZ Student School Uniforms (`rosariobz.com`)
+# rosario-bz-website
 
-Live storefront: [`https://rosariobz.com`](https://rosariobz.com)
+## About
 
-Digital storefront and student school-uniform catalog for **Rosario BZ** (*Deán Funes 595, Salta Capital, Argentina* — serving Salta families for 25+ years).
+`rosario-bz-website` is the digital storefront and school-uniform catalog for **Rosario BZ** (*Deán Funes 595, Salta Capital, Argentina*), live at [`https://rosariobz.com`](https://rosariobz.com).
 
-## Storefront Sections & Features
-- **School Catalog (`Nuestras Escuelas`):** Institutional student uniforms searchable by school.
-- **Core Lines:** *Básicos Escolares BZ*, *Accesorios BZ*, and *Línea Ciudadela*.
-- **Customer Support:** Exchange/return conditions (*Cambio y devolución*), care instructions (*Cuidados de lavado*), and direct WhatsApp reservation flow.
-- **Quality Checks:** Automated unit tests and GitHub Actions CI (`.github/workflows/ci.yml`).
+## Features
+
+- **School Uniform Catalog:** Organizes student uniforms by institution (`Nuestras Escuelas`) alongside `Básicos Escolares BZ`, `Accesorios BZ`, and `Línea Ciudadela`.
+- **Customer Information:** Includes exchange/return policies (`Cambio y devolución`), garment care instructions (`Cuidados de lavado`), and WhatsApp order reservation links.
+- **Automated Verification:** Includes unit tests and GitHub Actions CI checks in `.github/workflows/ci.yml`.
+
+## How to Use
+
+### Local Preview
+
+```bash
+python -m http.server 8000
+```
