@@ -1,5 +1,7 @@
 # rosario-bz-website
 
+[![CI](https://github.com/HipolitoB/rosario-bz-website/actions/workflows/ci.yml/badge.svg)](https://github.com/HipolitoB/rosario-bz-website/actions/workflows/ci.yml)
+
 ## About
 
 `rosario-bz-website` is the digital storefront and school-uniform catalog for **Rosario BZ** (*Deán Funes 595, Salta Capital, Argentina*), live at [`https://rosariobz.com`](https://rosariobz.com).
