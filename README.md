@@ -6,6 +6,11 @@
 
 `rosario-bz-website` is the digital storefront and school-uniform catalog for **Rosario BZ** (*Deán Funes 595, Salta Capital, Argentina*), live at [`https://rosariobz.com`](https://rosariobz.com).
 
+
+## Preview
+
+![Rosario BZ Storefront Preview](assets/storefront-preview.png)
+
 ## Features
 
 - **School Uniform Catalog:** Organizes student uniforms by institution (`Nuestras Escuelas`) alongside `Básicos Escolares BZ`, `Accesorios BZ`, and `Línea Ciudadela`.
